@@ -145,3 +145,47 @@ h1 {
 .nav-button:hover {
     background-color: #121212;
 }
+
+/* CONTENT */
+.main-content .content-padding {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+}
+
+.main-content h1 {
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+}
+
+.main-content h2 {
+    margin-bottom: 0.75rem;
+}
+
+.main-content p {
+    line-height: 1.6;
+}
+
+.main-content p + p {
+    margin-top: 1rem;
+}
+
+/* IMAGES */
+.main-content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.figures {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    align-items: flex-start;
+}
+
+.figures img {
+    flex: 1 1 14rem;
+    min-width: 0;
+}
