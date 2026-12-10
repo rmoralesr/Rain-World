@@ -114,6 +114,10 @@ h1 {
     object-fit: cover;
 }
 
+.show-bottom {
+    object-position: bottom;
+}
+
 .gallery-navigation {
     position: absolute;
     top: 50%;
