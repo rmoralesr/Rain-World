@@ -35,9 +35,119 @@
     
         <main>
             <!-- Contenido principal -->
-             <div class="main-content content-padding">
-                <p>ART & DESIGN</p>
-             </div>
+            <div class="main-content">
+                <h1 class="content-padding">Art & Design</h1>
+                <hr style="margin: 0;" width="100%" size="1">
+                <div class="content-padding">
+                    <p>
+                        In Rain World, art and design go hand in hand; the feelings and emotions that the game’s design
+                        aims to convey are closely linked to its visual art. For this reason, the two sections have been combined.
+                    </p>
+                </div>
+                <div class="content-padding">
+                    <h2>Design pillars</h2><br>
+                    <p>
+                        From the start, Joar did not want the game to be a spectacle for the player, but rather a living,
+                        breathing world, using Dwarf Fortress as an example. He didn't want any events programmed to happen
+                        at a specific time. Based on this initial idea, the game was designed to be an ecosystem; each
+                        creature has its own life, and nothing revolves around the player. If the player didn't exist, the
+                        world would remain the same.
+                    </p><br>
+                    <p>
+                        Following this same philosophy, the way the game communicated with the player was affected.
+                        Joar didn't want to include any kind of guide or text that wasn't part of the game world itself.
+                        Furthermore, this approach created a sense of being lost and having to figure things out for yourself,
+                        which was the game's intended purpose. An example of the subconscious guidance is the audio; the sound
+                        and music were designed to let the player know if they were in danger. Along with all of this, the game's
+                        AI was designed to navigate using noise and sight, which led to a strong emphasis on stealth.
+                    </p>
+                </div>
+                <div class="content-padding">
+                    <h2>Evolution of the objective</h2><br>
+                    <p>
+                        The project began as a fun little game for Joar to play with his cousin, without any thought that
+                        anyone else would see it. It was going to be called "Maze Runner", and the objective was to catch
+                        as many creatures as possible within a limited time and survive, heavily inspired by Pac-Man,
+                        comparing it to that game but with a stealth element.
+                    </p><br>
+                    <p>
+                        To solve the problem of limited time, rain was introduced. When time ran out, it would begin to
+                        rain heavily, creating the premise that hunting was only possible when it wasn't raining.
+                        This idea led to a name change for the project, which became "Rain World". Furthermore, it created
+                        the game's loop: go out, find food, find a shelter, and hibernate.
+                    </p><br>
+                    <p>
+                        The initial idea of capturing creatures within a time limit changed considerably, ultimately
+                        focusing on a single-player story campaign, with the original format becoming an extra multiplayer mode.
+                        The campaign's objective was initially very basic: find three hatchlings and, depending on the player's
+                        actions, save or lose them.
+                    </p>
+                </div>
+                <div class="content-padding">
+                    <h2>Art direction</h2><br>
+                    <p>
+                        The art direction has always been fairly clear, except for one idea: the game was initially going
+                        to be monochrome, but this was quickly discarded in favor of vibrant colors. The main inspiration
+                        was a graffiti world set in an abandoned industrial environment, and he also wanted to create a sense
+                        of alienation, a feeling Jakobsson experienced while studying in Seoul. Joar described this feeling
+                        with the idea of "the rat in Manhattan": The rat knows how to find food, hide, and survive in the
+                        subway, but doesn't understand the structural purpose of the system or why it was built.
+                    </p>
+                    <img src="../imagenes/Art/01_art-direction_graffiti.png" height="410" width="632" alt="graffities"/>
+                    <img src="../imagenes/Art/02_art-direction_industrial.png" height="1783" width="1280" alt="industrial"/>
+                    <img src="../imagenes/Art/03_art-direction_colors.png" height="676" width="468" alt="colors"/>
+                </div>
+                <div class="content-padding">
+                    <h2>Level design and evolution</h2><br>
+                    <p>
+                        The world was what changed the most during development. Initially, the game started as a 3x3
+                        grid of screens and progressed through levels, and as it ended up being an open world, the number
+                        of screens grew exponentially, ending up with more than 1,600 rooms spread across 12 regions in
+                        the base game alone.
+                    </p><br>
+                    <p>
+                        When the idea of creating a story was introduced, two paths were considered: a linear story
+                        (likely using the 3x3 grid and progressing through regions) or an open world divided into regions.
+                        Ultimately, Joar opted for an open world because it offered a lot of possibilities and allowed for
+                        the implementation of the idea that, depending on the player's knowledge of the world, they would
+                        be able to navigate paths that would otherwise seem impossible. This brings the game closer to the
+                        Metroidvania genre, but instead of acquiring items to progress, the player gains knowledge.
+                    </p><br>
+                    <img src="../imagenes/Art/04_level-design_3x3-grid-sketch.png" height="447" width="700" alt="sketch of the initial design"/>
+                    <img src="../imagenes/Art/05_level-design_world-map-0.1.png" height="495" width="640" alt="first layout of the world"/>
+                    <img src="../imagenes/Art/06_level-design_region-sketch.png" height="583" width="780" alt="sketch of the world"/>
+                    <p>
+                        The screens were created from scratch using a custom level editor. They were designed so that all
+                        objects in the world were made up of pieces that could be reused to form other objects, saving a
+                        lot of work in the art department. Furthermore, each screen was designed as a movement puzzle.
+                        The scene is rendered in 30 layers, creating a sense of depth and allowing for 2.5D shadows and
+                        shaders, but this also made implementing screen scrolling quite difficult. The team decided to
+                        sacrifice this scrolling, making areas with multiple screens abruptly cut in the middle to show
+                        each block of the room.
+                    </p>
+                    <img src="../imagenes/Art/07_level-design_screen-cuts-editor.png" height="106" width="640" alt="screen with five blocks"/>
+                </div>
+                <div class="content-padding">
+                    <h2>Creatures</h2><br>
+                    <p>
+                        The creature design and art style have been very clear since the beginning of development.
+                        For the player character, Joar drew inspiration from Mickey Mouse, but wanted to keep it as simple
+                        as possible, with a neutral expression and a single color. All the game's animations are procedurally generated.
+                    </p><br>
+                    <img src="../imagenes/Art/08_creatures_slugcat.png" height="225" width="225" alt="final slugcat design"/>
+                    <img src="../imagenes/Art/09_creatures_slugcat-variants.png" height="174" width="360" alt="initial designs of slugcats"/>
+                    <p>
+                        Lizards were originally intended to be the player's only enemy, and their color would determine
+                        their unique characteristics. This idea remained from the beginning, but many more types of creatures
+                        and dangers were later added.
+                    </p>
+                    <img src="../imagenes/Art/10_creatures_lizard-sketch.png" height="527" width="700" alt="lizard sketch"/>
+                    <img src="../imagenes/Art/14_creatures_sketches-4.png" height="960" width="574" alt="sketch 1"/>
+                    <img src="../imagenes/Art/13_creatures_sketches-3.png" height="726" width="444" alt="sketch 2"/>
+                    <img src="../imagenes/Art/12_creatures_sketches-2.png" height="669" width="400" alt="sketch 3"/>
+                    <img src="../imagenes/Art/11_creatures_sketches-1.png" height="735" width="500" alt="sketch 4"/>
+                </div>
+            </div>
         </main>
 
         <a href="#"><img class="fixed-button" src="../imagenes/arrow-button.png" width="38px" align="right"></img></a>
