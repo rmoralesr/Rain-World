@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Rain World</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jorge Garrido Larrosa, Raúl Morales Ruiz, Iván, David">
+    <meta name="description"
+        content="Website about the game Rain World, created as an exercise for the Video Game Technology course.">
+    <meta name="keywords" content="Rain World, Procedural Animation, Pathfinding, Game Development, Art">
+    <meta name="robots" content="index, follow">
+    <meta name="copyright" content="Videocult">
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+    <div class="page-container">
+        <header>
+            <nav class="menu content-padding">
+                <a href="../index.html" class="logo">Rain World</a>
+                <ul class="list-links">
+                    <li><a href="art-design.html">Art & Design</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="production.html">Production</a></li>
+                    <li><a href="qa.html">QA</a></li>
+                    <li><a href="postmortem.html">Postmortem</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Contenido principal -->
+            <div class="main-content">
+                <h1 class="content-padding">Technology</h1>
+                <hr style="margin: 0;" width="100%" size="1">
+                <div class="content-padding">
+                    <h2>Game Engine</h2><br>
+                    <p>
+                        Rain World se creó en Macromedia Director, una aplicación de Desarrollo de Software
+                        Multimedia, y fue programada en Lingo. Joar sabía que Lingo era un lenguaje muerto, pero
+                        llegó al 70-80% del desarrollo en ese lenguaje. Durante la campaña de Kickstarter, James
+                        aseguraba que Joar estaba estirando Lingo hasta su punto de ruptura y que para hacer muchas
+                        de las cosas que pedía la gente necesitarían migrar o reconstruir todo en otro lenguaje,
+                        diciendo que era lo mejor para el juego pero que sería caro y tedioso. Ante este dilema, y
+                        como recaudaron suficiente, se replantearon migrar el juego a Unity con Unityscript porque
+                        se parecía mucho a Lingo, esperando poder migrar la mayor parte del desarrollo sin muchos
+                        cambios. A Joar no le gustaba la idea de tener que usar un motor que le diera código
+                        prefabricado y que solo tuviera que arrastrar y soltar, él quería hacer todo a medida para
+                        el juego incluyendo colisiones, físicas y demás, por lo que acabaron pasando de Unityscript
+                        a C#, lo que también le permitía tener un árbol de herencia que es otra de las cosas que
+                        buscaba y Lingo no le ofrecía. Tras horas de probar Unity, se dio cuenta que todo lo que le
+                        proporcionaba le molestaba para su juego por lo que decidió quedarse con Unity solo como
+                        plataforma (renderizado, entrada, audio, depuración) y escribir el resto C#, utilizando el
+                        framework Futile. Al terminar el juego usando estas tecnologías, Joar asegura que Rain World
+                        is written in C#, and exists as a custom game engine that sort of lives inside Unity, using
+                        it for rendering, input, stuff like that.
+                    </p>
+                </div>
+
+                <div class="content-padding flex-content">
+                    <div style="width: 70%">
+                        <h2>Tools</h2><br>
+                        <p>
+                            Por lo que mencionan, Joar se encargó de hacer muchas de las herramientas internas para el
+                            desarrollo del juego, como el editor de niveles, motor de audio dinámico, una herramienta de
+                            assets visuales.
+                        </p>
+                    </div>
+                    <div style="width: 30%">
+                        <a href="https://www.youtube.com/watch?v=sEE3X1izaJA" target="_blank">
+                            <img style="max-width: 10rem;" src="https://img.youtube.com/vi/sEE3X1izaJA/hqdefault.jpg" width="100%" alt="Watch the video on YouTube">
+                        </a>
+                    </div>
+                    <!-- <iframe width="1332" height="749" src="https://www.youtube.com/watch?v=sEE3X1izaJA"
+                        title="Rain World Level Editor Demo" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+                </div>
+            </div>
+        </main>
+
+        <a href="#"><img class="fixed-button" src="../imagenes/arrow-button.png" width="38px" align="right"></img></a>
+
+        <footer class="footer content-padding">
+            <p>Copyright © 2026 Videocult. All rights reserved.</p>
+            <div>
+                <ul class="list-links">
+                    <li><a href="https://en.wikipedia.org/wiki/Privacy_policy">Privacy policy</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Terms_of_service">Terms of use</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>

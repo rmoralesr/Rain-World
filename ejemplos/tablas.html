@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title> TABLAS </title>
+        <meta charset = "UTF-8">
+        <meta name = "Author" content = "">
+        <style>
+            h1{
+                font-family: arial;
+                color:black;
+                background-color: orange;
+            }
+            h2{
+                font-family: arial;
+                color: white;
+                background-color: green;
+            }
+            body{
+                font-family: serif;
+                font-size: 12pt;
+                color:black;
+                background-color:white; //#rrggbb #ffffff
+            }
+        </style>
+        <script>
+        </script>
+    </head>
+    <body>
+	<h1> .: TABLAS :. </h1>
+	A B </br>
+	C D </br>	
+        
+	</br>
+
+	<table>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+	<table border="1">
+		<tr>
+			<td>A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+	<table border="1" width="100%">
+		<tr>
+			<td>A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+	<table border="1" width="200" height="200">
+		<tr>
+			<td width="50">A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+
+	<table border="5" bordercolor="orange" width="200" height="200">
+		<tr>
+			<td width="50">A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+
+	<h2> colores de fondo </h2>
+	<table border="5" bordercolor="orange" bgcolor="green"
+	width="200" height="200">
+		<tr bgcolor="purple">
+			<td width="50">A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td bgcolor="yellow">D</td>
+		</tr>
+	</table>
+
+	<h2> imágenes de fondo </h2>
+	<table border="1"
+	width="400" height="400" background="./imagenes/fondos/fondo8.gif">
+		<tr>
+			<td width="50">A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+	</br>
+
+	<table border="1" width="400" height="400">
+		<tr>
+			<td rowspan="2">A</td>
+			<td>B</td>
+		</tr>
+		<tr>
+			<td>C</td>
+		</tr>
+	</table>
+
+	<table border="1" width="400" height="400">
+		<tr>
+			<td colspan="2">A</td>
+		</tr>
+		<tr>
+			<td>B</td>
+			<td>C</td>
+		</tr>
+	</table>
+
+
+	<table border="1" width="400" height="400">
+		<tr>
+			<th>ENC A</th>
+			<th>ENC B</th>
+			<th>ENC C</th>
+			<th>ENC D</th>
+		</tr>
+		<tr>
+			<td valign="top">A</td>
+			<td valign="bottom">B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+	</table>
+	</br>
+	<h2> Grupos con THEAD/TBODY/TFOOT </h2>
+	<table border="1" width="400" height="400"
+	align="center" rules="rows"> //cols groups none
+		<thead bgcolor="orange">
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		</thead>
+		<tbody bgcolor="green">
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		</tbody>
+		<tfoot bgcolor="pink">
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		<tr>
+			<td>A</td>
+			<td>B</td>
+			<td>C</td>
+			<td>D</td>
+		</tr>
+		</tfoot>
+	</table>
+	</br>
+
+	<table border="1" cellspacing="20">
+		<tr>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+		</tr>
+		<tr>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+		</tr>
+	</table>
+
+	<table border="1" cellpadding="20">
+		<tr>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+		</tr>
+		<tr>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+		</tr>
+	</table>
+
+
+	<table border="0" cellpadding="0" cellspacing="0">
+		<tr>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+		</tr>
+		<tr>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+			<td><img src="imagenes/fondos/fondo2.gif"></td>
+		</tr>
+	</table>
+
+	<table>
+		<tr>
+			<td></td>
+		</tr>
+	</table>
+
+    </body>
+</html>

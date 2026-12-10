@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>ENLACES</title>
+        <meta charset="UTF-8">
+
+        <style>
+		h1 {
+			font-family:arial;
+			color:black;
+			background-color:orange
+		}
+		h2 {
+			font-family:arial;
+			color:white;
+			background-color:green;
+		}
+		a {
+			font-family: impact;
+			font-size: 14pt;
+			background-color: orange;
+			text-decoration:none;
+		}
+		a:link {
+			color:green;
+		}
+		a:visited {
+			color:black;
+		}
+		a:hover {
+			//color:orange;
+			cursor: help;
+		}
+		a:active {
+			color:blue;
+		}
+	</style>
+        <script></script>
+    </head>
+    <body>
+	<a name="inicio"></a>
+	<h1 id="inicio">.:ENLACES:.</h1>
+	<pre>
+Etiqueta a --> anchor
+    Para linkar a otra dirección
+	<a></a>
+    Atributos: 
+	*href="URL" --> dirección del link
+    		(URL - Universal Resource Locator):
+		·Página web
+		·Archivo (.pdf, .doc, imagen)
+		·Correo
+		·...
+
+	*target="" --> donde cargo la web 
+		·_self (en la misma pestaña)
+		<b>·_blank (pestaña nueva)</b>
+		·_top
+		·_parent
+
+	*title="Texto" --> dar información extra del link
+
+
+    MARCADORES
+	Usan el atributo name y sirven como punto al que ir. Para ir a ellos se usa href y se indica el name usando #{name}
+    	<a href="#inicio">SUBIR</a>
+	
+	</pre>
+	<ol>
+		<li> <a href="#externos"> Enlaces externos a nuestra web </a> </li>
+		<li> <a href="#internos"> Enlaces a páginas de nuestra web o SITE </a> </li>
+		<li> <a href="#marcadores"> Enlaces dentro de nuestra página .html </a> </li>
+		<li> <a href="#urls"> Enlaces a diferentes url's </a> </li>
+	</ol>
+	<a name="externos"></a>
+	<h2> Enlaces externos a nuestra web </h2>
+
+	<a title="Ir a ESAT" target="_blank" href="https://www.esat.es/estudios/programacion-videojuegos#course-learning">Ir a ESAT</a> <br><br>
+
+	DISTINGUIR ENTRE: <br>
+	Direcciones absolutas y direcciones relativas <br>
+	https://www.esat.es --> dir. absoluta <br>
+	listas.html --> dir. relativa <br>
+	
+	<a name="internos"></a>
+	<h2> Enlaces a páginas de nuestro SITE </h2>
+	Ir a <a href="listas.html">Listas</a>
+	
+	<a name="marcadores"></a>
+	<h2> Enlaces dentro de nuestra página .html - MARCADORES </h2>
+	Nos movemos dentro de nuestra página .html<br>
+	colocando marcadores en ella.<br>
+	Con a name="nombre_del_marcador"<br><br>
+
+	Los nombres: son case sensitive Inicio != inicio.<br>
+	No podemos usar espacios en blanco en los nombres.<br>
+	No podemos usar palabras reservadas<br>
+	
+	<h2> Contenido de mi página </h2>
+<p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent vitae gravida orci. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean bibendum ex et odio dapibus, nec porta sapien laoreet. Nulla id enim vel arcu suscipit consectetur vitae vulputate ipsum. Mauris tristique venenatis dignissim. Nulla dictum est fermentum posuere vehicula. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam consequat dolor id ipsum tincidunt congue. Curabitur efficitur odio vel luctus gravida. Morbi efficitur ullamcorper libero a tincidunt. Vestibulum maximus varius arcu. Pellentesque vitae sodales nulla. Sed dui dui, rutrum id lobortis vitae, dignissim dapibus arcu. Cras sit amet viverra velit, at aliquam sem.
+</p>
+
+<p>
+Donec fringilla elit eu nulla blandit pulvinar. Ut elementum dapibus mi, eu dictum leo ultricies vel. Mauris eleifend ex sit amet lacus venenatis, nec porta velit tristique. Nam malesuada vehicula viverra. Mauris faucibus auctor eros, nec sollicitudin elit eleifend eu. Nam ornare elit ut est placerat posuere. Sed faucibus leo ante, a vehicula turpis sollicitudin vel. Vestibulum ut mollis mi.
+</p>
+
+<p>
+Cras sit amet mauris magna. Donec dolor tellus, posuere eu facilisis ut, porta at risus. Vestibulum non lacinia neque, eget euismod quam. In mollis dapibus arcu, ac fermentum urna faucibus a. Fusce iaculis dictum orci eu mattis. Sed sem nulla, vulputate porttitor malesuada sit amet, pharetra et mi. Maecenas venenatis ligula libero, et semper mi rhoncus quis. Phasellus bibendum tellus tortor, aliquam ultricies mi commodo a.
+</p>
+
+
+	<a name="urls"></a>
+	<h2> Enlaces a diferentes url's </h2>
+	href="url" <br>
+	navegación www con el protocolo http <br>
+	<br>
+	correo con el protocolo mailto://
+	enviar un correo a <a href="mailto://ansurias@esat.es">ansurias</a> <br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    	<a href="#inicio"><img src="imagenes/top.png" width="3%" align="right"></img></a>
+    </body>
+</html>
