@@ -21,7 +21,8 @@
     <div class="page-container">
         <header>
             <nav class="menu">
-                <a href="../index.html" class="logo"><img src="../imagenes/logo.png" style="min-width: 100px;" width="17%"></img> <!-- Rain World --></a>
+                <a href="../index.html" class="logo"><img src="../imagenes/logo.png" style="min-width: 100px;"
+                        width="17%"></img> <!-- Rain World --></a>
                 <ul class="list-links content-padding">
                     <li><a href="art-design.html">Art & Design</a></li>
                     <li><a href="technology.html">Technology</a></li>
@@ -41,45 +42,119 @@
                 <div class="content-padding">
                     <h2>Game Engine</h2><br>
                     <p>
-                        Rain World se creó en Macromedia Director, una aplicación de Desarrollo de Software
-                        Multimedia, y fue programada en Lingo. Joar sabía que Lingo era un lenguaje muerto, pero
-                        llegó al 70-80% del desarrollo en ese lenguaje. Durante la campaña de Kickstarter, James
-                        aseguraba que Joar estaba estirando Lingo hasta su punto de ruptura y que para hacer muchas
-                        de las cosas que pedía la gente necesitarían migrar o reconstruir todo en otro lenguaje,
-                        diciendo que era lo mejor para el juego pero que sería caro y tedioso. Ante este dilema, y
-                        como recaudaron suficiente, se replantearon migrar el juego a Unity con Unityscript porque
-                        se parecía mucho a Lingo, esperando poder migrar la mayor parte del desarrollo sin muchos
-                        cambios. A Joar no le gustaba la idea de tener que usar un motor que le diera código
-                        prefabricado y que solo tuviera que arrastrar y soltar, él quería hacer todo a medida para
-                        el juego incluyendo colisiones, físicas y demás, por lo que acabaron pasando de Unityscript
-                        a C#, lo que también le permitía tener un árbol de herencia que es otra de las cosas que
-                        buscaba y Lingo no le ofrecía. Tras horas de probar Unity, se dio cuenta que todo lo que le
-                        proporcionaba le molestaba para su juego por lo que decidió quedarse con Unity solo como
-                        plataforma (renderizado, entrada, audio, depuración) y escribir el resto C#, utilizando el
-                        framework Futile. Al terminar el juego usando estas tecnologías, Joar asegura que Rain World
-                        is written in C#, and exists as a custom game engine that sort of lives inside Unity, using
-                        it for rendering, input, stuff like that.
+                        Rain World was created in Macromedia Director, a multimedia software development application,
+                        and programmed in Lingo. Joar knew that Lingo was a dead language, but he reached 70-80% of the
+                        development in that language. During the Kickstarter campaign, James explained that Joar was
+                        pushing Lingo to its breaking point and that, in order to do many of the things people were
+                        asking for, they would need to migrate or rebuild everything in another language, saying that it
+                        was the best thing for the game but it would be expensive and tedious.
+                    </p>
+                    <p>
+                        Faced with this dilemma, and having raised sufficient funds, they reconsidered migrating the
+                        game to Unity with Unityscript because it was very similar to Lingo, hoping to be able to
+                        migrate most of the development without many changes.
+                    </p>
+                    <p>
+                        However, Joar did not like the idea of having to use an engine that gave him prefabricated code
+                        and where he would only have to drag and drop functionality, he wanted to make everything custom
+                        for the game, including collisions and physics. At the end, they ended up switching from
+                        Unityscript to C#, which also allowed him to have an inheritance tree, which is another of the
+                        things he was looking for and that Lingo did not offer him.
+                    </p>
+                    <p>
+                        After spending time testing Unity, he realized that everything it provided bothered him for his
+                        game, so he decided to keep Unity strictly as a platform (rendering, input, audio, debugging)
+                        while writing the rest of the game in C#, using the Futile framework. After finishing the game
+                        using these technologies, Joar states that Rain World is written in C#, and exists as a custom
+                        game engine that sort of lives inside Unity, using it for rendering, input, stuff like that.
                     </p>
                 </div>
 
-                <div class="content-padding flex-content">
-                    <div style="width: 70%">
-                        <h2>Tools</h2><br>
-                        <p>
-                            Por lo que mencionan, Joar se encargó de hacer muchas de las herramientas internas para el
-                            desarrollo del juego, como el editor de niveles, motor de audio dinámico, una herramienta de
-                            assets visuales.
-                        </p>
-                    </div>
-                    <div style="width: 30%">
+                <div class="content-padding">
+                    <!-- <div style="width: 70%"> -->
+                    <h2>Tools</h2><br>
+                    <p>
+                        Joar was in charge of making many of the internal tools for the development of the game, such as
+                        the level editor, a dynamic audio engine, a visual assets tool, and a few other internal tools.
+                    </p>
+                    <p>
+                        The level editor was born together with the game, inside it, but he decided to separate them so
+                        that people who do not want to create levels could have a smaller file and this way, there’s no
+                        need to perfect the editor before releasing the game, with the intention of releasing it at a
+                        later date. In it, you could work on the design of the rooms, the effects, the lighting, the
+                        cameras, the tiles and the collisions, and then everything was rendered together within the
+                        editor.
+                    </p>
+                    <p>
+                        This level editor was left with Director + Lingo, and with an interface that Joar described as
+                        hell. The editor was released for modders, and after the DLC came out, an updated version was
+                        shared.
+                    </p>
+                    <!-- </div> -->
+                    <div style="padding: 2rem 2rem 0 2rem;">
                         <a href="https://www.youtube.com/watch?v=sEE3X1izaJA" target="_blank">
-                            <img style="max-width: 10rem;" src="https://img.youtube.com/vi/sEE3X1izaJA/hqdefault.jpg" width="100%" alt="Watch the video on YouTube">
+                            <img src="../imagenes/level-editor.png" width="100%"
+                                alt="Watch the video on YouTube">
                         </a>
                     </div>
                     <!-- <iframe width="1332" height="749" src="https://www.youtube.com/watch?v=sEE3X1izaJA"
                         title="Rain World Level Editor Demo" frameborder="0"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+                </div>
+                <div class="content-padding">
+                    <h2>Pathfinding</h2><br>
+                    <p>
+                        Joar developed the pathfinding system based on two existing algorithms: Dijkstra’s algorithm and
+                        the A* search algorithm. All creatures share the same generic pathfinding, but each one brings
+                        the cost involved in taking each route. Depending on the cost and the route, the creature will
+                        detect the route as possible or impossible. At the start of a level, each lizard calculated an
+                        initial pathfinding to see which areas it could reach, and all those calculations were done in a
+                        single frame, making that frame very long. He solved this by spreading the calculation over
+                        several frames.
+                    </p>
+                </div>
+                <div class="content-padding">
+                    <h2>Procedural Animation</h2><br>
+                    <p>
+                        The creatures in Rain World are not animated as such. Instead, all their movement is generated
+                        with code that reacts to their environment and the movements they have to make. The creatures'
+                        logic was split in two layers: a simpler layer that handles physics and movement, and a second
+                        layer that renders the creature in detail on top of the previous layer. In this way, since the
+                        creatures are constantly moving around the world even though you don't see them, they would only
+                        use the simple layer on off-screen creatures, consuming far fewer resources.
+                    </p>
+                    <p>
+                        The movement of the creatures is based on two types of AI: the one that decides where to go, and
+                        the other, locomotion AI, which decides how to move the body there (where to put the limbs, what
+                        point to grab onto, when to switch from walking to flying). Joar wanted to do it this way
+                        because he wanted the players to see the creatures' intentions, like the creatures getting
+                        frustrated at not being able to reach you, seeing it in how they move.
+                    </p>
+                </div>
+                <div class="content-padding">
+                    <h2>Modding</h2><br>
+                    <p>
+                        Videocult made the decision to put almost all of the game's assets in a folder called
+                        StreamingAssets, which was not compressed in the final version, which made it easier for mod
+                        creators to view and edit them. They also made decisions in the compilation process to make it
+                        easier for those who use .NET decompilers. Furthermore, they made their development tools, such
+                        as the level editor, available so that modders would have much of the same software they used
+                        during development.
+                    </p>
+                    <p>
+                        The main problem that began to appear was when several mods tried to modify the same file,
+                        causing a conflict between them. To solve this, they created two systems. One is a concept of a
+                        “modification file,” which is a file with special proprietary syntax that lets the modders
+                        specify specific modification actions to perform on the file rather than replacing its contents
+                        entirely. Another tool available to deal with conflicts is that mods can be reordered in the
+                        installed mods list, so that if two mods do end up conflicting, the player can choose to give
+                        priority to one mod over the other in resolving the conflicts.
+                    </p>
+                    <p>
+                        Thanks to these decisions and solutions, the community became involved in creating mods for the
+                        game, which led Videocult to notice some modders and end up hiring them for the DLC.
+                    </p>
                 </div>
             </div>
         </main>
