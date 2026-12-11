@@ -1,6 +1,7 @@
 # slugcat_demo
 slugcat demo project
 
-cd C:\Users\Jorge\Esat\Slugcat\slugcat_demo\src\main
+Activar opciones de visualización especial -> F2
+Desactivar opciones de visualización especial -> F1
 
-cd ..\..\.compiled && compilacion C: main.cc && cd ..\src\main
+Activar / desactivar opciones por separado -> 1-6
