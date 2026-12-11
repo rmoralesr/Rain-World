@@ -108,7 +108,7 @@ h1 {
 .gallery-item img {
     display: block;
     width: 100%;
-    height: 60vh;
+    height: 84vh;
     object-fit: cover;
 }
 
